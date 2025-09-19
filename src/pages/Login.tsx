@@ -1,4 +1,5 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
@@ -6,11 +7,17 @@ import { Label } from "@/components/ui/label";
 const Login = () => {
   const [username, setUsername] = useState("");
   const [password, setPassword] = useState("");
+  const navigate = useNavigate();
 
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
-    // Handle login logic here
-    console.log("Login attempt:", { username, password });
+
+    if (password === "matthew") {
+      console.log("Login successful");
+      navigate("/");
+    } else {
+      console.log("Login failed");
+    }
   };
 
   return (
@@ -58,8 +65,9 @@ const Login = () => {
             </div>
 
             <Button
+              onClick={handleSubmit}
               type="submit"
-              className="w-full bg-gradient-animated text-primary-foreground hover:opacity-90 shadow-glow hover:shadow-glow transition-all duration-300 font-semibold animate-beer-flow-slow bg-[length:200%_200%]"
+              className="w-full bg-primary text-primary-foreground hover:opacity-90 font-semibold"
             >
               Send It
             </Button>

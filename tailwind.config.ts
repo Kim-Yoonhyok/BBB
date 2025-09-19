@@ -107,6 +107,28 @@ export default {
             filter: "drop-shadow(0 0 10px hsl(42 100% 65% / 0.3))"
           },
         },
+        "spazzing-colors": {
+          "0%": { 
+            backgroundColor: "hsl(45 100% 50%)",
+            boxShadow: "0 0 15px hsl(45 100% 50% / 0.3)"
+          },
+          "25%": { 
+            backgroundColor: "hsl(42 100% 65%)",
+            boxShadow: "0 0 15px hsl(42 100% 65% / 0.3)"
+          },
+          "50%": { 
+            backgroundColor: "hsl(30 100% 45%)",
+            boxShadow: "0 0 15px hsl(30 100% 45% / 0.3)"
+          },
+          "75%": { 
+            backgroundColor: "hsl(35 100% 55%)",
+            boxShadow: "0 0 15px hsl(35 100% 55% / 0.3)"
+          },
+          "100%": { 
+            backgroundColor: "hsl(45 100% 50%)",
+            boxShadow: "0 0 15px hsl(45 100% 50% / 0.3)"
+          },
+        },
       },
       animation: {
         "accordion-down": "accordion-down 0.2s ease-out",
@@ -114,6 +136,7 @@ export default {
         "beer-flow": "beer-flow 4s ease-in-out infinite",
         "beer-flow-slow": "beer-flow-slow 8s ease-in-out infinite",
         "bbb-glow": "bbb-glow 3s ease-in-out infinite",
+        "spazzing-colors": "spazzing-colors 3s ease-in-out infinite",
       },
       borderRadius: {
         lg: "var(--radius)",
